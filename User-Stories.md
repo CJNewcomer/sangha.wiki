@@ -15,9 +15,6 @@
 * [Google Maps - Search](https://github.com/CJNewcomer/sangha/wiki/User-Stories#google-maps-search)
 
 
-# User Stories Bonus Goals
-
-
 ## _Authorization_
 As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
@@ -42,7 +39,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
   * Not yet -- maybe in a future story
 
 ### Acceptance Criteria
-**Given** that I'm a logged-out user and
+**Given** that I'm a **logged-out** user and
 
 1. When I'm on the / route and click "Log In"
     * Then there will be a login modal with an email or username and password field and a "Log In" button to submit the form.
@@ -50,14 +47,13 @@ As an unauthorized user, I want to be able to login to the website via a form, s
     * Then at the bottom of the form, I will see a message "Invalid credentials. Please try again."
 3. When I try to fill out the form with a valid email and password and press the "Log In" button
     * Then I will stay on the home page, the modal login form will disappear, and the nav bar will update.
-4. When I try to click browse pets
-    * Then I will be rerouted to a search page with a list view of pets without the ability to view full details
-**Given** that I am a logged-in user
+
+**Given** that I am a **logged-in** user
 
 1. When I refresh a page
     * Then I will still be logged in and stay on that page
-2. When I try to click browse pets
-    * Then I will be rerouted to a search page with a list view of pets and all their details, plus profile access
+2. When I try to click Search Classes
+    * Then I will be rerouted to a search page with a list view of classes and all their details, plus profile access
 
 ## _Sign-Up_
 As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Sangha.
@@ -68,7 +64,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 * Will we confirm their password during signup?
     * User will confirm the password through a confirm password field.
 * What route should we use for signup?
-    * The form will use a method of POST with an action of /api/user
+    * The form will use a method of POST with an action of `/api/student` or `/api/teacher`
 * Where should the user be redirected after signup?
     * Splash Page with updated Navigation Bar
 * What happens if the user with the username or email already exists?
@@ -81,7 +77,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
     * We will request user location (city, state, country)
 
 ### Acceptance Criteria
-**Given** that I'm a logged-out user and
+**Given** that I'm a **logged-out** user and
 
 1. When I'm on the / route and click "Sign Up"
     * Then there will be a sign-up modal with an email or username and password field and a "Sign-Up" button
@@ -156,7 +152,7 @@ As a **logged-in** user, I want to view a specific class so that I can see its d
     * THen I will see the class at `/classes/:classId(\\d+)` that shows the details of the class and the option to book said class
 
 ## _Create a Class_
-As a **logged-in** user that is a teacher, I want to add a new class or retreat, so that I may teach fellow teachers and my students and create community.
+As a **logged-in** user that is a teacher, I want to add a new class, so that I may teach fellow teachers and my students and create community.
 
 ### Questions
 * What route will be used to get to the "Create a Class" form/modal?
