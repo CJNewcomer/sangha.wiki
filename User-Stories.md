@@ -110,9 +110,9 @@ As a **logged-in** or **logged-out** user, I want to see a Navigation Bar at the
 1. When I click logout
     * Then the navbar will be updated, and I will be redirected to the Splash Page
 2. When I click on "Search Classes"
-    * Then I will be redirected via the href on the anchor tag to /classes.
+    * Then I will be redirected via the href on the anchor tag to `/classes`.
 3. When I click on "Profile"
-    * Then I will be redirected via the href on the anchor tag to /users/:UserId(\\d+)
+    * Then I will be redirected via the href on the anchor tag to `/users/:UserId(\\d+)`
 
 ## _Search Classes_
 As a **logged-in** user, I want to see a list of all classes available to me to book
@@ -124,7 +124,7 @@ As a **logged-in** user, I want to see a list of all classes available to me to 
     * Filter classes by type, location, teacher, difficulty, in-person/virtual
 * What information will users be able to see on the classes in the list?
     * Basic information including name, type, date/time, teacher, difficulty, description, price
-    * The name/image of the class will have an anchor with an href to the detailed view of that class (/classes/:id(\\d+)).
+    * The name/image of the class will have an anchor with an href to the detailed view of that class `/classes/:id(\\d+)`.
 * What route is used to view classes?
     * A GET request to /api/classes
 
@@ -164,7 +164,7 @@ As a **logged-in** user that is a teacher, I want to add a new class, so that I 
 * What happens when a user enters invalid credentials?
     * Display errors
 * Where will we redirect a user after creating a class?
-    * To that detailed view page of the newly created class (`/classes/:classId(\\d+)`)
+    * To that detailed view page of the newly created class `/classes/:classId(\\d+)`
 * What happens if a class already exists with the same name?
     * Classes can have the same name, type, and teacher, just as long as the Date/Time are not the same for multiple classes with same teacher
 * How will we protect from cross-site request forgery?
