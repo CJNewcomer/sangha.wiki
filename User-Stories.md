@@ -1,19 +1,19 @@
 # User Stories
 
-*
-*
-*
-*
-*
-*
-*
-*
-*
+*[Authorization](https://github.com/CJNewcomer/sangha/wiki/User-Stories#authorization)
+*[Sign-Up](https://github.com/CJNewcomer/sangha/wiki/User-Stories#sign-up)
+*[Navigation Bar](https://github.com/CJNewcomer/sangha/wiki/User-Stories#navigation-bar)
+*[Authorization](https://github.com/CJNewcomer/sangha/wiki/User-Stories#authorization)
+*[Authorization](https://github.com/CJNewcomer/sangha/wiki/User-Stories#authorization)
+*[Authorization](https://github.com/CJNewcomer/sangha/wiki/User-Stories#authorization)
+*[Authorization](https://github.com/CJNewcomer/sangha/wiki/User-Stories#authorization)
+*[Authorization](https://github.com/CJNewcomer/sangha/wiki/User-Stories#authorization)
+*[Authorization](https://github.com/CJNewcomer/sangha/wiki/User-Stories#authorization)
 
 # User Stories Bonus Goals
-*
-*
-*
+*[Authorization](https://github.com/CJNewcomer/sangha/wiki/User-Stories#authorization)
+*[Authorization](https://github.com/CJNewcomer/sangha/wiki/User-Stories#authorization)
+*[Authorization](https://github.com/CJNewcomer/sangha/wiki/User-Stories#authorization)
 
 ## _Authorization_
 As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
