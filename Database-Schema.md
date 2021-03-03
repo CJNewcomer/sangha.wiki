@@ -10,7 +10,7 @@
 | `last_name`       |  string     | not null                           |
 | `email`           |  string     | not null, unique                   |
 | `profile_image`   |  string     | nullable, unique                   |
-| `is_teacher`      |  boolen     | not null, default=false            |
+| `is_teacher`      |  boolean    | not null, default=false            |
 | `hashedPassword`  |  string     | not null                           |
 
 * Unique index on userName
@@ -19,7 +19,7 @@
 * Users have a One to Many relationship with Classes
 * Users have a Many to Many relationship with Classes through userClasses
 * Users have a One to Many relationship with Reviews
-* Users have a Many to Many relationship with Reviews through Classes
+* Users have a Many to Many relationship with Reviews through userClasses
 * Users have a One to Many relationship with Messages
 * Users have a Many to Many relationship with other Users through Messages
 * Users have a Many to Many relationship with Follows through `followed_id`
@@ -47,7 +47,7 @@
 * Classes have a Many to One relationship with Users
 * Classes have a Many to Many relationship with Users through userClasses
 * Classes have a Many to One relationship with Locations
-* Classes have a Many to Many relationship with Reviews (db.table(class_reviews))
+* Classes have a Many to Many relationship with Reviews through userClasses
 
 
 ## `USER CLASSES`
@@ -57,7 +57,7 @@
 | `id`              |  integer     | not null, primary key              |
 | `user_id`         |  integer     | not null, foreign key              |
 | `class_id`        |  integer     | not null, foreign key              |
-| `review_id`        |  integer     | not null, foreign key              |
+| `review_id`       |  integer     | not null, foreign key              |
 
 
 ## `MESSAGES`
