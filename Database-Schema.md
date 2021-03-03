@@ -1,7 +1,5 @@
 # Database Schema
 
-[[sangha.wiki/images/Sangha.png | DB Schema]]
-
 ## `USERS`
 
 | column name       |  data type  |  details                           |
@@ -48,7 +46,7 @@
 * Column `user_id` references Users table
 * Classes have a Many to One relationship with Users
 * Classes have a Many to Many relationship with Users through userClasses
-* Classes have a One to Many relationship with Locations
+* Classes have a Many to One relationship with Locations
 * Classes have a Many to Many relationship with Reviews (db.table(class_reviews))
 
 
@@ -59,6 +57,7 @@
 | `id`              |  integer     | not null, primary key              |
 | `user_id`         |  integer     | not null, foreign key              |
 | `class_id`        |  integer     | not null, foreign key              |
+| `review_id`        |  integer     | not null, foreign key              |
 
 
 ## `MESSAGES`
