@@ -1,5 +1,7 @@
 # Database Schema
 
+![](sangha.wiki/images/Sangha.png)
+
 ## `USERS`
 
 | column name       |  data type  |  details                           |
