@@ -1,5 +1,6 @@
 # Database Schema
 
+[[/images/path/to/Sangha.png|DB Schema]]
 
 ## `USERS`
 
