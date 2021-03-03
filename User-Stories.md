@@ -134,7 +134,7 @@ As a **logged-in** user, I want to see a list of all classes available to me to 
 1. When I use the option to search classes
     * Then a list of all classes by type, ordered by date/time
 2. When I click on a specific class
-    * Then I will be redirect to /classes/:id(\\d+)
+    * Then I will be redirect to `/classes/:id(\\d+)`
 
 
 ## _Class/Booking Page_
@@ -164,7 +164,7 @@ As a **logged-in** user that is a teacher, I want to add a new class, so that I 
 * What happens when a user enters invalid credentials?
     * Display errors
 * Where will we redirect a user after creating a class?
-    * To that detailed view page of the newly created class (/classes/:classId(\\d+))
+    * To that detailed view page of the newly created class (`/classes/:classId(\\d+)`)
 * What happens if a class already exists with the same name?
     * Classes can have the same name, type, and teacher, just as long as the Date/Time are not the same for multiple classes with same teacher
 * How will we protect from cross-site request forgery?
