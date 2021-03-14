@@ -17,11 +17,11 @@
 ## Search Classes w/Filter
 * All users can search for classes, only logged-in can view and book classes
 
-## Messaging
-* Logged in users can message students and teachers
-
 ## Reviews
 * Logged in users can leave reviews on classes they have booked and attended
+
+## Messaging
+* Logged in users can message students and teachers
 
 ## Production README
 * Brief explanation of what the app is and does
