@@ -34,5 +34,4 @@
 * Code snippets to highlight the best code
 
 ## Bonus: Follows
-## Bonus: Create a Retreat
 ## Bonus: Google Maps - Search
